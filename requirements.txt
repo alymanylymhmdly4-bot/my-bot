@@ -1,0 +1,5 @@
+telethon
+requests
+Pillow
+aiohttp
+python-magic
